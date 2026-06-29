@@ -1,0 +1,11 @@
+spring.application.name=todo
+
+# 数据库连接配置（复制 application.properties 并填入真实值）
+spring.datasource.url=jdbc:postgresql://aws-1-ap-northeast-1.pooler.supabase.com:6543/postgres
+spring.datasource.username=postgres.你的用户名
+spring.datasource.password=你的密码
+spring.datasource.driver-class-name=org.postgresql.Driver
+
+# MyBatis 配置
+mybatis.mapper-locations=classpath:mapper/*.xml
+mybatis.configuration.map-underscore-to-camel-case=true
